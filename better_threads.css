@@ -1,0 +1,23 @@
+/* SPDX-License-Identifier: MIT */
+#messagelist .bt-summary {
+    display: none;
+}
+#messagelist tr.thread:not(.expanded) .bt-original.bt-has-summary {
+    display: none;
+}
+#messagelist tr.thread:not(.expanded) .bt-summary {
+    display: inline;
+}
+#messagelist .bt-unread-count {
+    font-weight: 700;
+    padding-inline: .2em;
+}
+#messagelist tr.unroot td.subject > span.fromto,
+#messagelist tr.unroot td.subject > span.subject,
+#messagelist tr.unroot td.subject a,
+#messagelist tr.unroot td.from,
+#messagelist tr.unroot td.to,
+#messagelist tr.unroot td.fromto,
+#messagelist tr.thread.unread td.subject > span.fromto {
+    font-weight: 700;
+}

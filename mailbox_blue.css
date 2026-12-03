@@ -1,0 +1,27 @@
+/* SPDX-License-Identifier: MIT */
+/* Optional local palette, scoped to conversation sender/subject. Preserve the
+   skin's unread weights, flagged/deleted colours and selection backgrounds. */
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.subject > span.fromto,
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.subject > span.fromto .rcmContactAddress,
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.subject a,
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.subject a > span,
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.from .rcmContactAddress,
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.to .rcmContactAddress,
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.fromto .rcmContactAddress,
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.from,
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.to,
+html #messagelist tr.thread:not(.deleted):not(.flagged) td.fromto {
+    color: #0047b3;
+}
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.subject > span.fromto,
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.subject > span.fromto .rcmContactAddress,
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.subject a,
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.subject a > span,
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.from .rcmContactAddress,
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.to .rcmContactAddress,
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.fromto .rcmContactAddress,
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.from,
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.to,
+html.dark-mode body #messagelist tr.thread:not(.deleted):not(.flagged) td.fromto {
+    color: #b8d5ff;
+}
